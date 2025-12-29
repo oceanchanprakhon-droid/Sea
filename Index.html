@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sea & Ocean Questions</title>
+  <meta name="description" content="Simple questions and answers about the sea and ocean." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    :root{
+      --bg:#0f172a;
+      --fg:#e5e7eb;
+      --card:rgba(255,255,255,0.08);
+      --muted:rgba(255,255,255,0.65);
+    }
+
+    *{ box-sizing:border-box; }
+
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--fg);
+      font-family:system-ui, sans-serif;
+      line-height:1.7;
+    }
+
+    header, section, footer{
+      max-width:800px;
+      margin:auto;
+      padding:24px;
+    }
+
+    h1,h2{ margin-top:0; }
+
+    .card{
+      background:var(--card);
+      border-radius:14px;
+      padding:16px;
+      margin-bottom:16px;
+    }
+
+    .question{
+      font-weight:600;
+      cursor:pointer;
+    }
+
+    .answer{
+      display:none;
+      margin-top:8px;
+      color:var(--muted);
+    }
+
+    footer{
+      text-align:center;
+      font-size:13px;
+      color:var(--muted);
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Sea & Ocean</h1>
+  <p>
+    Simple questions and clear explanations about the sea.
+  </p>
+</header>
+
+<section id="sea">
+
+  <div class="card">
+    <div class="question">What is the sea?</div>
+    <div class="answer">
+      The sea is a large body of salty water connected to the ocean.
+      It supports climate balance and marine life.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="question">Why is the sea salty?</div>
+    <div class="answer">
+      Salt comes from rocks that dissolve over time.
+      Rivers carry these minerals into the sea.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="question">Why does the sea look blue?</div>
+    <div class="answer">
+      Water absorbs most colors except blue.
+      Blue light reflects back to our eyes.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="question">Why do waves form?</div>
+    <div class="answer">
+      Wind transfers energy to the water surface.
+      Stronger wind creates larger waves.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="question">Why does the sea feel calming?</div>
+    <div class="answer">
+      Repetitive sounds and open horizons relax the nervous system.
+      The mind interprets the environment as safe.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="question">Why are tides always changing?</div>
+    <div class="answer">
+      Tides are caused by the Moon and Sun’s gravity.
+      Earth’s rotation controls their timing.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="question">Why is the sea dangerous sometimes?</div>
+    <div class="answer">
+      Weather, currents, and depth can change suddenly.
+      The sea follows natural forces, not human rules.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="question">Why does the sea smell different?</div>
+    <div class="answer">
+      The smell comes from salt, algae, and microorganisms.
+      These compounds rise into the air.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="question">Why does the sea never feel still?</div>
+    <div class="answer">
+      Wind, gravity, and Earth’s rotation constantly move water.
+      True stillness rarely exists.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="question">Why do people feel small near the sea?</div>
+    <div class="answer">
+      Vast space and scale reduce the sense of control.
+      The mind compares itself to something much larger.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="question">Why is the sea important to life?</div>
+    <div class="answer">
+      It regulates temperature and supports food chains.
+      Life on Earth began in the sea.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="question">Why does sound travel far near the sea?</div>
+    <div class="answer">
+      Open space and humid air affect sound waves.
+      Fewer obstacles allow sound to carry farther.
+    </div>
+  </div>
+
+</section>
+
+<footer>
+  Static site • No login • No database
+</footer>
+
+<script>
+  document.querySelectorAll('.question').forEach(q=>{
+    q.addEventListener('click',()=>{
+      const a = q.nextElementSibling;
+      a.style.display = a.style.display === 'block' ? 'none' : 'block';
+    });
+  });
+</script>
+
+</body>
+</html>
